@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalopt",
+  "version": "${version}",
+  "name": "Crystal Optimizer",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.crystalopt.CrystalOptimizer"] },
+  "mixins": ["crystalopt.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.11", "java": ">=21" }
+}
